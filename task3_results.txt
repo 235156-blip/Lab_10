@@ -1,0 +1,21 @@
+Six candidate models and their validation F1-scores:
+- KNN (n_neighbors=3): 0.126
+- KNN (n_neighbors=5): 0.132
+- KNN (n_neighbors=9): 0.118
+- Decision Tree (max_depth=3): 0.053
+- Decision Tree (max_depth=5): 0.068
+- Decision Tree (max_depth=8): 0.230
+
+Chosen classifier and setting: Decision Tree (max_depth=8) (Validation F1-score: 0.230)
+
+Final test evaluation:
+Confusion matrix:
+[[777  24]
+ [ 91  13]]
+Precision: 0.351
+Recall: 0.125
+F1-score: 0.184
+ROC-AUC: 0.550
+
+Conclusion on false negatives and recall:
+Because term deposit subscribers ('yes') are a minority class in the dataset, the model produces notable false negatives and a relatively low recall score. Missing true subscribers means fewer interested clients are reached during campaigns. Adjusting the classification threshold or addressing class imbalance would help raise recall when capturing potential subscribers is important.
